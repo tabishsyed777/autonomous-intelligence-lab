@@ -54,3 +54,19 @@ The department registry lives in `lib/data.ts`, agent profiles in `lib/profiles.
 ## Author
 
 [Tabish Syed](https://tabishsyed777.github.io/tabz-/) · AI Systems Architect · [AgentOps HQ](https://github.com/tabishsyed777/AgentOps-by-tabz-) · [GENESIS AI](https://github.com/tabishsyed777/GENESIS-AI)
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["autonomous-intelligence-lab"]
+    root --> n0["app/ (16 files): Application code"]
+    root --> n1["components/ (10 files): Project file"]
+    root --> n2["lib/ (8 files): Project file"]
+    root --> n3[".github/ (1 files): GitHub Actions workflows"]
+    root --> n4["public/ (1 files): Project file"]
+    root --> n5["scripts/ (1 files): Helper scripts"]
+    root --> ci[".github Workflows (CI)"]
+```
