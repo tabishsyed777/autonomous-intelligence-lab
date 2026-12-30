@@ -30,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   <div><span className="bio-label">About the Founder</span>
     <h2 id="founder-name">Tabish Syed</h2>
     <div className="bio-title">AI Agent Architect<br />Founder of Autonomous Intelligence Lab</div>
+    <a className="project-mail" href="mailto:tabishsyed05@gmail.com?subject=Autonomous%20Intelligence%20Lab%20enquiry">Discuss an AI workflow <span aria-hidden="true">↗</span></a>
   </div>
   <div className="bio-links">
     <a href="tel:+917875012501"><b>Phone</b><span>+91 78750 12501</span></a>

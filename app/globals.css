@@ -1101,3 +1101,33 @@ main.wrap:has(.frontTree) {max-width:1450px;padding-inline:clamp(18px,4vw,68px)}
  .frontTree .branch strong {font-size:13px;overflow-wrap:anywhere}
  .frontTree .branch small {font-size:9px;letter-spacing:0}
 }
+
+/* Product introduction and founder contact */
+.frontTree .treeHero {background:radial-gradient(ellipse at 50% 75%,#c2f2f4,transparent 48%),linear-gradient(116deg,#ecf6ff,#efebff 53%,#dce9ff);box-shadow:0 16px 52px -30px #14386c4a}
+.frontTree .treeHero .pitch .support {max-width:38ch;font-size:17px;text-wrap:pretty;color:#364965}
+.frontTree .treeRoot .rootProfile {isolation:isolate}
+.frontTree .treeRoot .halo:after {inset:-24px;border:1px dashed #496ec559;box-shadow:0 0 0 11px #ffffff59,0 0 0 12px #ffffffab}
+.frontTree .rootProfile strong {margin-top:34px;font-size:23px}
+.frontTree .treeHero .entryFoot {display:flex;flex-direction:column;align-items:center;gap:8px}
+.frontTree .treeHero .entry-disclosure {color:#43526d;letter-spacing:.055em}
+.frontTree .treeHero .entryExtras {font-size:14px;color:#234779}
+.frontTree .treeHero .entry-actions .btn-primary {background:linear-gradient(120deg,#174cb0,#4834b2);box-shadow:0 7px 22px -6px #1f40b84a}
+.frontTree .treeLevel {color:#243856}
+.frontTree .branch {background:linear-gradient(to top,#fff 32%,color-mix(in srgb,var(--branch) 7%,#fff))}
+@media(min-width:1101px){.frontTree .treeRoot {margin-top:4px}.frontTree .treeHero {min-height:404px}.frontTree .treeHero .entry-actions {justify-content:center}}
+@media(max-width:850px){.frontTree .treeHero .pitch .support {font-size:16px;line-height:1.52}.frontTree .treeHero .entryFoot{order:0;margin-bottom:26px}.frontTree .treeHero .entryExtras{margin:0}.frontTree .treeHero .entry-disclosure{line-height:1.6}.frontTree .rootProfile strong{margin-top:32px}}
+@media(max-width:480px){.frontTree .treeHero .entry-actions .btn{padding-inline:14px;font-size:13px}}
+#founder {
+ --contact-accent: #2251ac;
+ border-radius:20px;
+ background:linear-gradient(110deg, color-mix(in srgb,var(--contact-accent) 7%,transparent),transparent 58%),#fff;
+ box-shadow:0 18px 55px -36px #14274247;
+}
+#founder .bio-label {color:var(--contact-accent);letter-spacing:.17em}
+#founder .bio-links {min-width:min(100%,300px)}
+#founder .bio-links a {gap:18px;line-height:1.55}
+#founder .bio-links a:hover {color:var(--contact-accent)}
+#founder .project-mail {display:inline-flex;align-items:center;gap:10px;min-height:42px;margin-top:14px;padding:8px 17px;border-radius:50px;font:600 14px/1.45 system-ui;letter-spacing:0;text-decoration:none;background:var(--contact-accent);color:#fff}
+#founder .project-mail:hover {filter:brightness(1.1);text-decoration:underline;text-underline-offset:3px}
+#founder .project-mail:focus-visible {outline:3px solid var(--contact-accent);outline-offset:4px}
+@media(max-width:610px){#founder .bio-links a{gap:8px}}

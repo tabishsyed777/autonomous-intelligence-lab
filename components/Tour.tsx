@@ -160,7 +160,7 @@ export default function Tour({ skipEntry = false, initialStep = 0 }: { skipEntry
         <div className="pitch">
           <p className="eyebrow">The $1M Business Lab</p>
           <h1>One decision.<br/><span>Fifty specialists.</span></h1>
-          <p className="support">Follow a business question through your AI team.</p>
+          <p className="support">Would you spend another $800 on ads? Follow the evidence from marketing, inventory and finance before you decide.</p>
         </div>
         <div className="entryFoot">
         <div className="entry-actions">
