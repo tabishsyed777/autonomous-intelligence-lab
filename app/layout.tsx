@@ -25,11 +25,23 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ProfileSheetProvider>
             <ScrollFX />
             <Header />
-            <main className="wrap">{children}</main>
+            <main className="wrap">{children}<section id="founder" aria-labelledby="founder-name">
+  <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/founder.jpg"} width="158" height="158" loading="lazy" alt="Tabish Syed" />
+  <div><span className="bio-label">About the Founder</span>
+    <h2 id="founder-name">Tabish Syed</h2>
+    <div className="bio-title">AI Agent Architect<br />Founder of Autonomous Intelligence Lab</div>
+  </div>
+  <div className="bio-links">
+    <a href="tel:+917875012501"><b>Phone</b><span>+91 78750 12501</span></a>
+    <a href="mailto:tabishsyed05@gmail.com"><b>Email</b><span>tabishsyed05@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/tabish-syed-52970325b/" target="_blank" rel="noopener noreferrer"><b>LinkedIn</b><span>tabish-syed-52970325b ↗</span></a>
+  </div>
+</section>
+</main>
             <footer className="site-footer">
               <div className="wrap">
                 <p>
-                  Architecture by <strong>Tabish Syed</strong>, AI Systems Architect and creator of AgentOps HQ.{" "}
+                  Architecture by <strong>Tabish Syed</strong>, AI Agent Architect and creator of AgentOps HQ.{" "}
                   <a href="https://tabishsyed777.github.io/tabz-/" target="_blank" rel="noopener noreferrer">Tabish Syed portfolio ↗</a> ·{" "}
                   <a href="https://github.com/tabishsyed777/AgentOps-by-tabz-" target="_blank" rel="noopener noreferrer">AgentOps HQ on GitHub ↗</a> ·{" "}
                   <a href="https://github.com/tabishsyed777/GENESIS-AI" target="_blank" rel="noopener noreferrer">GENESIS AI on GitHub ↗</a>
