@@ -986,3 +986,45 @@ body:has(.agentSheet[open]){overflow:hidden}
   .treeHero .pitch h1 br{display:block}
   .treeHero .pitch h1 span:before{content:none}
 }
+
+/* Responsive presentation and keyboard navigation */
+.frontTree { --enterprise-grad:linear-gradient(100deg,#1555be,#5c44b1 70%,#235da6) }
+.treeHero .support {color:#405670;line-height:1.6}
+.treeHero .entry-disclosure {font-size:12px;color:#50617a}
+.frontTree .treeLevel { color:#445875;font-weight:600 }
+.frontTree .branch {border-radius:18px;box-shadow:0 10px 22px -15px #1c41675c}
+.frontTree .branch:hover {box-shadow:0 12px 26px -10px #26508947; border-color:#678cc4}
+.frontTree .entry-actions .btn-primary,.site-header .btn-open-lab {background:#174cb0;color:white;box-shadow:0 5px 16px -7px #174cb0aa}
+.frontTree .entry-actions .btn-primary:hover,.site-header .btn-open-lab:hover {background:#143b84}
+.frontTree .teams a {line-height:1.45}
+.frontTree .teams a:hover { text-decoration:underline;text-underline-offset:3px }
+@media(min-width:1000px){
+ .frontTree .treeHero {background:radial-gradient(ellipse at 50% 50%,#d7e9ff80,transparent 50%)}
+ .frontTree .treeHero h1 {font-size:clamp(38px,4.1vw,54px);letter-spacing:-.05em}
+}
+@media(max-width:650px){
+ .frontTree .treeHero .support {font-size:16px}
+ .frontTree .entry-actions .btn {min-height:46px}
+ .frontTree .branch {border-radius:13px}
+}
+:where(a,button,input,select,summary,textarea,[tabindex]):focus-visible {
+  outline: 3px solid #2370cc;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto !important }
+  :where(a,button,input,select,summary) { transition: none !important }
+}
+/* Fine layout */
+.frontTree .treeHero .eyebrow { color:#214ea8;letter-spacing:.14em }
+.frontTree .treeRoot .rootProfile {filter:drop-shadow(0 12px 20px #174e9530)}
+.frontTree .treeLevel {font-size:11px;letter-spacing:.115em}
+.frontTree .teams th {background:#eff5ff}
+.frontTree .teams td {background:#ffffffdb}
+.frontTree .teams td:hover {background:#eff6ff}
+@media(min-width:1050px){
+ .frontTree .treeHero {background:radial-gradient(ellipse 32% 80% at 50% 52%,#d6eaff 0%,transparent 99%),radial-gradient(#1640911c 1px,transparent 1px) center/18px 18px,#f5f9ff; border:1px solid #dce7f5;border-radius:26px;padding:26px 2.5%;min-height:304px}
+ .frontTree .treeHero .entryFoot {max-width:34%}
+ .frontTree .treeHero .entry-actions .btn {padding-inline:15px}
+ .frontTree .treeHero h1 {font-size:clamp(34px,3.8vw,49px)}
+}
