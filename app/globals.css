@@ -1049,3 +1049,55 @@ body:has(.agentSheet[open]){overflow:hidden}
  #founder {flex-direction:column;width:100%;padding:24px 16px;border-radius:14px}
  #founder .bio-links a {font-size:13px;min-height:44px;gap:10px}
 }
+
+/* Give the agent directory space at each level. */
+body:has(.frontTree) {background:linear-gradient(155deg,#f5faff 0%,#fff 44%,#f6f3ff 78%,#e9fbf8)}
+main.wrap:has(.frontTree) {max-width:1450px;padding-inline:clamp(18px,4vw,68px)}
+.frontTree {padding-top:clamp(28px,4vw,66px)}
+.frontTree .treeHero {background:radial-gradient(ellipse at 50% 90%,#c2f2f4,transparent 51%),linear-gradient(112deg,#e5f2ff,#f0edff 58%,#e3eaff);border-radius:32px;border:1px solid #dce6fb}
+.frontTree .treeHero .support {font-size:18px;line-height:1.6}
+.frontTree .treeHero h1 span {background-image:linear-gradient(110deg,#1457c4,#7636bf)}
+.frontTree .treeLevel {margin:52px 0 26px;font-size:12px}
+.frontTree .teams {gap:20px}
+.frontTree .teams a {min-height:60px;padding:14px 16px;font-size:15px}
+.frontTree .teams th a {min-height:82px;font-size:16px}
+.frontTree .teams small {font-size:12px}
+.frontTree .teams th {background:color-mix(in srgb,var(--branch) 8%,white)}
+.frontTree .branch {padding:22px 10px;min-height:158px}
+.frontTree .branch strong {font-size:15px;line-height:1.35}
+@media(min-width:1001px){
+ .frontTree .treeHero {min-height:372px;padding:40px 3%}
+ .frontTree .treeRoot {top:calc(clamp(28px,4vw,66px) + 38px)}
+ .frontTree .entry-actions {flex-wrap:wrap;gap:14px}
+ .frontTree .branches {gap:16px}
+ .frontTree .teams {grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+}
+@media(min-width:701px) and (max-width:1000px){.frontTree .teams {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){
+ .frontTree .treeHero {padding:28px 18px}
+ .frontTree .treeLevel {margin:34px 0 20px;font-size:10px}
+ .frontTree .branch {padding:15px 6px;min-height:115px}
+ .frontTree .branch strong {font-size:13px}
+}
+@media(max-width:700px){
+ .frontTree .teams {grid-template-columns:1fr}
+ .frontTree .treeHero .support {font-size:16px}
+ .frontTree .treeHero h1 {font-size:clamp(28px,7.7vw,44px)}
+ .frontTree .entry-actions {flex-wrap:wrap}
+ .frontTree .branches {gap:10px}
+}
+@media(max-width:850px){
+ .frontTree .treeHero .entryFoot {order:0;margin:26px auto 12px}
+ .frontTree .treeHero .entry-actions {gap:12px}
+ .frontTree .treeLevel {flex-wrap:wrap;line-height:1.5}
+ .frontTree {background:radial-gradient(ellipse 100% 420px at 50% 240px,#dce6ff,transparent);border-radius:24px}
+}
+@media(min-width:851px) and (max-width:1100px){
+ .frontTree .treeHero {min-height:356px;padding:18px}
+ .frontTree .treeRoot {top:78px}
+ .frontTree .halo {width:175px}
+ .frontTree .treeHero h1 {font-size:33px}
+ .frontTree .treeHero .entry-actions {flex-wrap:wrap}
+ .frontTree .branch strong {font-size:13px;overflow-wrap:anywhere}
+ .frontTree .branch small {font-size:9px;letter-spacing:0}
+}
